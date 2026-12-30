@@ -1,0 +1,39 @@
+{
+  "name": "pi-model-guidance",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Model-specific system prompt guidance for the pi harness: a Markdown file in ~/.pi/agent/model-guidance whose name matches the active model's id or display name is appended to the system prompt as the model_guidance section.",
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "system-prompt",
+    "model-guidance"
+  ],
+  "scripts": {
+    "test": "node --experimental-strip-types --disable-warning=ExperimentalWarning --test test/*.test.ts"
+  },
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "files": [
+    "src",
+    "examples",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "peerDependenciesMeta": {
+    "@earendil-works/pi-coding-agent": {
+      "optional": true
+    }
+  }
+}
